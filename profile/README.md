@@ -1,24 +1,31 @@
 <p align="center"><img src="https://raw.githubusercontent.com/Deviops-app/.github/main/profile/devi-banner.png" alt="DEVI" width="600"></p>
 
-## DEVI
+<h3 align="center">The digital workspace for professionals.</h3>
 
-**Intelligence by Design.** Forensic tools for verified digital forensic examiners, from DEVI Ops LLC.
+DEVI is the digital workspace for professionals who work with evidence: secure it, prove every finding, and deliver the case, with one record of who did what.
 
-Every DEVI tool works offline, opens evidence read-only, says plainly what a result can and cannot show, and ships signed with a published SHA-256.
+### Secure it → prove it → deliver it
 
-### Tools
+- **Secure evidence.** Sealed and accounted for from the first moment.
+- **Prove every finding.** Tie each element of the case to the records that support it.
+- **Deliver to court.** Signed reports and the finalized case, handed off to the prosecutor.
 
-| Tool | What it does |
+### Every case, start to finish
+
+| Area | What DEVI does |
 | --- | --- |
-| [DEVI Validate](https://deviops.app/tools/devi-validate/) | Re-checks the hash values another tool recorded for your evidence, offline and read-only, and writes a PDF verification record. |
-| [DEVI Decrypt](https://deviops.app/tools/devi-decrypt/) | Decrypts Apple and iCloud OpenPGP provider returns offline on Windows. |
-| [DEVI Registry](https://deviops.app/tools/devi-registry/) | A sourced database of app and artifact metadata for examiners, with an offline Windows app. |
+| Cases | Every case you work, from the first report to the prosecutor. |
+| Evidence & Property | Every item in your care, accounted for from booking to disposal. |
+| Legal Process | Write, sign, serve and track warrants and requests from the case. |
+| Forensics | Open evidence without changing it, and run the lab across your units. |
+| Investigations | Search the whole case at once and trace how people, accounts, phones and businesses connect. |
+| OBDIN | The core of DEVI. Every agency's intel, connected only where it counts. |
+| Court & Prosecution | Prove every element and deliver a verified case. |
+| Records & Release | Answer records requests on time, with every release approved. |
 
-Downloads are for approved accounts. Request access at **[deviops.app](https://deviops.app)**.
+Learn more and request access for your organization at **[deviops.app](https://deviops.app)**.
 
-- Need help? See [deviops.app/support](https://deviops.app/support/).
-- Found a security problem? Report it privately. See [SECURITY.md](https://github.com/Deviops-app/.github/blob/main/SECURITY.md).
+- Help: [deviops.app/support](https://deviops.app/support/)
+- Security reports: see [SECURITY.md](https://github.com/Deviops-app/.github/blob/main/SECURITY.md)
 
-Please never send real evidence, case material, or personal data.
-
-DEVI tools do not carry a court, standards-body, or laboratory certification. Each lab should validate a tool under its own procedures before relying on it in casework.
+<sub>DEVI is built by DEVI Ops LLC.</sub>
