@@ -20,6 +20,6 @@ Include the tool and version, the Windows version, and the steps or input needed
 
 ## Supported versions
 
-Only the latest release of each tool receives security fixes. Check for updates in the app, or download the latest release from <https://deviops.app/tools/>.
+Only the latest release of each tool receives security fixes. Check for updates in the app, or download the latest release from <https://deviops.app/services/>.
 
 A repository can add its own `SECURITY.md` with details that apply only to that tool. That file takes priority over this one.

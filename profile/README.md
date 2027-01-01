@@ -2,30 +2,32 @@
 
 <h3 align="center">The digital workspace for professionals.</h3>
 
-DEVI is the digital workspace for professionals who work with evidence: secure it, prove every finding, and deliver the case, with one record of who did what.
+DEVI is the digital workspace for professionals who work with evidence: bring it into the case, work every case with your whole unit, and keep one record of who did what. From the first file to the finished case, DEVI gives private and law enforcement agencies one place for digital forensic evaluation and investigation.
 
-### Secure it → prove it → deliver it
+### Start it, bring in the evidence, work it
 
-- **Secure evidence.** Sealed and accounted for from the first moment.
-- **Prove every finding.** Tie each element of the case to the records that support it.
-- **Deliver to court.** Signed reports and the finalized case, handed off to the prosecutor.
+- **Start a case.** Every case your unit works, from one start page.
+- **Bring in the evidence.** Files and extractions, kept exactly as received.
+- **Work it.** Your forensic tools in the browser, right next to the evidence.
 
-### Every case, start to finish
+### Services
 
-| Area | What DEVI does |
+| Service | What DEVI does |
 | --- | --- |
-| Cases | Every case you work, from the first report to the prosecutor. |
-| Evidence & Property | Every item in your care, accounted for from booking to disposal. |
-| Legal Process | Write, sign, serve and track warrants and requests from the case. |
-| Forensics | Open evidence without changing it, and run the lab across your units. |
-| Investigations | Search the whole case at once and trace how people, accounts, phones and businesses connect. |
-| OBDIN | The core of DEVI. Every agency's intel, connected only where it counts. |
-| Court & Prosecution | Prove every element and deliver a verified case. |
-| Records & Release | Answer records requests on time, with every release approved. |
+| Cases | Every case your unit works, from one start page. |
+| Lab | Request extractions and follow each one back to the case. |
+| Evidence | Files and extractions in the browser, each kept exactly as received. |
+| Workstations | Your forensic tools in the browser, right next to the evidence. |
+| Identity & Access | People, roles, groups and permission sets, reviewed on a schedule. |
+| Settings | Your organization's rules and case templates, set once. |
+| Audit | Who did what, and when, across your organization. |
+| Usage & Billing | Usage, budgets, limits and month reports, in one place. |
+| Plugins | Reviewed plugins, turned on by your administrator. |
 
 Learn more and request access for your organization at **[deviops.app](https://deviops.app)**.
 
-- Help: [deviops.app/support](https://deviops.app/support/)
-- Security reports: see [SECURITY.md](https://github.com/Deviops-app/.github/blob/main/SECURITY.md)
+- Contact and support: [deviops.app/contact](https://deviops.app/contact/)
+- Trust Center: [deviops.app/trust](https://deviops.app/trust/)
+- Report a security issue: [deviops.app/security/disclosure](https://deviops.app/security/disclosure/)
 
 <sub>DEVI is built by DEVI Ops LLC.</sub>
